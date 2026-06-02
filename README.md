@@ -46,5 +46,7 @@ Use the following procedure to unpack the node:
 ### Table using HTML
 | LED | LED Color | Description|
 ------
-| CON Port | - | Configure the GigaVUE‑HC3 locally over a serial terminal connection (RJ-45 console port).|
+| CON Port | - | Configure the GigaVUE‑HC3 locally over a serial terminal connection (RJ-45 console port).
+------
 | Row 3| LED Color| Description - 3|
+------
